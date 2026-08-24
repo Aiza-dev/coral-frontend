@@ -1,0 +1,71 @@
+ @import "tailwindcss";
+ 
+ @custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-peach: #ffd6c2;
+  --color-coral: #ff6f61;
+  --color-darkOrange: #ff4500;
+  --color-charcoal: #0f172a;
+  --color-glassDark: rgba(15, 23, 42, 0.75);
+}
+
+/* Global */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #080808;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+/* Neon Coral Glow */
+.neon-coral {
+  box-shadow:
+    0 0 5px rgba(255, 111, 97, 0.6),
+    0 0 15px rgba(255, 111, 97, 0.5),
+    0 0 30px rgba(255, 69, 0, 0.35);
+}
+
+/* Neon Orange Glow */
+.neon-orange {
+  box-shadow:
+    0 0 5px rgba(255, 69, 0, 0.6),
+    0 0 15px rgba(255, 69, 0, 0.5),
+    0 0 30px rgba(255, 111, 97, 0.3);
+}
+
+/* Neon Text */
+.neon-text {
+  text-shadow:
+    0 0 5px rgba(255, 111, 97, 0.8),
+    0 0 15px rgba(255, 69, 0, 0.6),
+    0 0 30px rgba(255, 69, 0, 0.4);
+}
+
+/* Selection */
+::selection {
+  background: #ff6f61;
+  color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff4500;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6f61;
+}
